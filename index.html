@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fire Claims Recovery — Fire Intelligence for the Restoration Industry</title>
+<meta name="description" content="Fire Claims Recovery builds the tools that put restoration and claims professionals first on the scene. Maker of Ranger Alert, real-time fire-lead intelligence across Texas.">
+<meta property="og:title" content="Fire Claims Recovery">
+<meta property="og:description" content="Fire intelligence for the restoration industry. Maker of Ranger Alert.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.fireclaimsrecovery.com">
+<link rel="canonical" href="https://www.fireclaimsrecovery.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #071625;
+    --bg-2: #0A1B2E;
+    --surface: #13243A;
+    --surface-2: #1B2F47;
+    --border: #1F3A52;
+    --border-strong: #2A4968;
+    --text: #F2F0ED;
+    --text-dim: #C9D4DF;
+    --muted: #94A7B8;
+    --muted-2: #6F8699;
+    --accent: #ED1C24;
+    --accent-hover: #F24349;
+    --cyan: #3A9EC2;
+    --success: #4ADE80;
+    --radius: 14px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.5;
+  }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(7, 22, 37, 0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 66px; }
+  .brand { display: flex; align-items: center; gap: 11px; font-weight: 800; font-size: 16.5px; letter-spacing: -0.02em; }
+  .brand svg { width: 30px; height: 30px; flex: none; }
+  .nav-links { display: flex; align-items: center; gap: 26px; }
+  .nav-links a.txt { font-size: 14.5px; font-weight: 600; color: var(--muted); transition: color 0.15s; }
+  .nav-links a.txt:hover { color: var(--text); }
+  .nav-cta {
+    background: var(--accent); color: #fff; font-weight: 600; font-size: 14px;
+    padding: 9px 18px; border-radius: 12px; transition: background 0.15s;
+  }
+  .nav-cta:hover { background: var(--accent-hover); }
+
+  .hero { padding: 92px 0 78px; text-align: center; }
+  .kicker { font-size: 12.5px; font-weight: 800; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent-hover); }
+  .hero h1 {
+    margin-top: 18px; font-size: clamp(40px, 6vw, 66px); font-weight: 800;
+    letter-spacing: -0.038em; line-height: 1.03;
+  }
+  .hero h1 .accent { color: var(--accent); }
+  .hero p.sub { margin: 22px auto 0; font-size: 18.5px; color: var(--muted); max-width: 60ch; }
+  .hero-ctas { margin-top: 34px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--accent); color: #fff; font-weight: 700; font-size: 15.5px;
+    padding: 15px 28px; border-radius: var(--radius); display: inline-flex; align-items: center; gap: 9px;
+    transition: background 0.15s;
+  }
+  .btn-primary:hover { background: var(--accent-hover); }
+  .btn-ghost {
+    color: var(--text-dim); font-weight: 600; font-size: 15px;
+    padding: 15px 24px; border-radius: var(--radius); border: 1px solid var(--border-strong);
+    transition: border-color 0.15s, color 0.15s;
+  }
+  .btn-ghost:hover { border-color: var(--muted-2); color: var(--text); }
+
+  section { padding: 78px 0; }
+  .section-head { text-align: center; max-width: 62ch; margin: 0 auto; }
+  h2.title { margin-top: 10px; font-size: clamp(29px, 3.8vw, 40px); font-weight: 800; letter-spacing: -0.03em; }
+  p.lede { margin-top: 14px; color: var(--muted); font-size: 17px; }
+
+  /* Product spotlight — Ranger Alert */
+  .product { background: rgba(19,36,58,0.4); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+  .product-grid { display: grid; grid-template-columns: 1fr 0.85fr; gap: 52px; align-items: center; }
+  .product-badge { display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cyan); }
+  .product-grid h2 { margin-top: 14px; font-size: clamp(28px, 3.6vw, 38px); font-weight: 800; letter-spacing: -0.03em; }
+  .product-grid p { margin-top: 14px; color: var(--muted); font-size: 16.5px; max-width: 48ch; }
+  .product-list { margin-top: 22px; list-style: none; display: grid; gap: 12px; }
+  .product-list li { display: flex; gap: 11px; font-size: 15px; color: var(--text-dim); align-items: flex-start; }
+  .product-list .dot { color: var(--accent); font-weight: 800; line-height: 1.4; }
+  .product-ctas { margin-top: 30px; display: flex; gap: 13px; flex-wrap: wrap; }
+
+  .phone-col { display: flex; justify-content: center; }
+  .phone {
+    width: 300px; border-radius: 40px; border: 1px solid var(--border-strong);
+    background: linear-gradient(180deg, var(--bg-2) 0%, var(--bg) 100%);
+    padding: 13px; box-shadow: 0 40px 80px -32px rgba(0,0,0,0.7), 0 0 0 8px rgba(19,36,58,0.45);
+  }
+  .phone-screen { border-radius: 28px; overflow: hidden; background: var(--bg); border: 1px solid var(--border); }
+  .app-head { padding: 15px 15px 11px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border); }
+  .app-head .city { font-weight: 800; font-size: 16px; letter-spacing: -0.02em; }
+  .app-head .live { display: flex; align-items: center; gap: 6px; font-size: 10.5px; font-weight: 700; color: var(--success); text-transform: uppercase; letter-spacing: 0.08em; }
+  .live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--success); animation: pulse 1.8s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: 0.35; } }
+  .lead-card { margin: 10px 11px 0; background: var(--surface); border: 1px solid var(--border); border-radius: 13px; padding: 12px 13px; }
+  .lead-card:last-child { margin-bottom: 12px; }
+  .lead-top { display: flex; align-items: center; gap: 8px; }
+  .tier { font-size: 10px; font-weight: 800; padding: 2.5px 7px; border-radius: 6px; letter-spacing: 0.04em; }
+  .tier-a { background: rgba(237,28,36,0.16); color: var(--accent-hover); border: 1px solid rgba(237,28,36,0.35); }
+  .tier-b { background: rgba(58,158,194,0.13); color: var(--cyan); border: 1px solid rgba(58,158,194,0.3); }
+  .sev { font-size: 10.5px; font-weight: 700; color: #F87171; }
+  .lead-time { margin-left: auto; font-size: 10.5px; color: var(--muted-2); }
+  .lead-addr { margin-top: 8px; font-weight: 700; font-size: 14px; letter-spacing: -0.01em; }
+  .lead-meta { margin-top: 3px; font-size: 11.5px; color: var(--muted); }
+  .lead-owner { margin-top: 9px; padding-top: 9px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; font-size: 11.5px; }
+  .lead-owner .k { color: var(--muted-2); }
+  .lead-owner .v { color: var(--text-dim); font-weight: 600; }
+
+  /* Pillars */
+  .pillars { margin-top: 46px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .pillar { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px 24px; }
+  .pillar .bar { width: 34px; height: 3px; border-radius: 2px; background: var(--accent); margin-bottom: 16px; }
+  .pillar h3 { font-size: 18px; font-weight: 700; letter-spacing: -0.02em; }
+  .pillar p { margin-top: 9px; font-size: 14.5px; color: var(--muted); }
+
+  /* About / company */
+  .about { background: rgba(19,36,58,0.4); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 46px; align-items: center; }
+  .about h2 { font-size: clamp(27px, 3.4vw, 36px); font-weight: 800; letter-spacing: -0.03em; }
+  .about p { margin-top: 15px; color: var(--muted); font-size: 16px; }
+  .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .stat { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; }
+  .stat .n { font-size: 30px; font-weight: 800; letter-spacing: -0.03em; color: var(--text); }
+  .stat .l { margin-top: 5px; font-size: 13.5px; color: var(--muted); }
+
+  /* Contact CTA */
+  .contact { text-align: center; }
+  .contact .btn-primary { margin-top: 26px; }
+  .contact-mail { margin-top: 18px; font-size: 15px; color: var(--muted); }
+  .contact-mail a { color: var(--cyan); font-weight: 600; }
+
+  footer { border-top: 1px solid var(--border); padding: 38px 0 50px; }
+  .foot { display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; font-size: 13px; color: var(--muted-2); }
+  .foot-links { display: flex; gap: 22px; }
+  .foot-links a { color: var(--muted); font-weight: 600; }
+  .foot-links a:hover { color: var(--text-dim); }
+
+  @media (max-width: 880px) {
+    .product-grid, .about-grid { grid-template-columns: 1fr; gap: 40px; }
+    .pillars { grid-template-columns: 1fr; }
+    .hero { padding: 60px 0 52px; }
+    section { padding: 58px 0; }
+    .nav-links a.txt { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-inner">
+    <a class="brand" href="/">
+      <svg viewBox="0 0 375 375" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#ED1C24" d="M273.7 191.3c-51.8 29.5-85.5 63.3-98.2 98.7a91 91 0 0 0-5.3 23.8c-1 11.4 7.9 21.3 19.3 21.5h.4c2.1 0 4.2-.1 6.3-.3l3.2-.3.5-.1h-.2c-1.4.3 2.3-.2.2 0 4-.7 7.8-1.3 11.7-2.3 4-1 8-2.2 11.9-3.6 1.7-.6 3.4-1.3 5.1-2h.1l1.8-.8 2.6-1.2h.1c7.8-3.7 15-8.5 21.1-14.5a107 107 0 0 0 16.9-22.2l1.7-2.9c15.2-28.5 16.3-63.7.2-94.1ZM185.1 37.5a7.4 7.4 0 0 0-.2 6.4 102 102 0 0 1 8.1 65.8c-6.2 27.9-25.1 48.2-45.3 67.1-9.2 8.7-18.5 17.4-26.4 27.4v0h-.1l.1-.1-1 1.4-1.1 1.5c-1 1.3-1.9 2.7-2.8 4.1a91 91 0 0 0-10.5 22c-2.6 12.7-1.7 27 3.7 38.9a137 137 0 0 0 13.3 24.6l1 1.3.6.9v0l.7.8c.3.5.7.9 1 1.3 3.1 3.8 6.5 7.4 10.1 10.7 1.1 1 2.2 2 3.4 2.9l1.5 1.3v0c1.6 1.2 3.3 2.4 5 3.5 1.2.8 2.4 1.5 3.6 2.2a112 112 0 0 1 7-41.8c8-22.4 23-44 44.6-64.2 33.6-31.7 41.1-82.3 18-122.3ZM177 96a86 86 0 0 1-14.3 38c-2 3-2.9 4.1-5.1 6.8a171 171 0 0 1-6.6 7.4c-4.6 4.9-9.4 9.5-14.2 14.1-20 18.9-40.2 38.3-47.6 65.8l-.1.3c-.6 2.2-3.9 1.6-3.7-.7 1.4-13.6 5.6-27.1 12.9-39.8 0 0 69.8-88 73.9-128.2A85 85 0 0 1 177 96"/></svg>
+      Fire Claims Recovery
+    </a>
+    <div class="nav-links">
+      <a class="txt" href="#product">Ranger Alert</a>
+      <a class="txt" href="#about">Company</a>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="wrap hero">
+  <div class="kicker">Fire Claims Recovery LLC · Texas</div>
+  <h1>Fire intelligence for the <span class="accent">restoration industry.</span></h1>
+  <p class="sub">
+    We build the tools that put restoration and claims professionals first on the scene.
+    Our flagship product, Ranger Alert, delivers real-time, verified structure-fire leads
+    across Texas — with the property record and owner details attached.
+  </p>
+  <div class="hero-ctas">
+    <a class="btn-primary" href="#product">Explore Ranger Alert</a>
+    <a class="btn-ghost" href="#contact">Get in touch</a>
+  </div>
+</header>
+
+<section id="product" class="product">
+  <div class="wrap product-grid">
+    <div>
+      <span class="product-badge">Our flagship product</span>
+      <h2>Ranger Alert</h2>
+      <p>
+        The moment a structure fire is dispatched, our customers see it first — the address,
+        property value, severity, and owner details, in seconds. It's the edge that gets a
+        restoration crew to the door before anyone else.
+      </p>
+      <ul class="product-list">
+        <li><span class="dot">•</span> Real-time, verified structure-fire alerts across Texas</li>
+        <li><span class="dot">•</span> Property intelligence — owner, value, type — on every lead</li>
+        <li><span class="dot">•</span> Severity scoring and a live incident map</li>
+        <li><span class="dot">•</span> Team pipeline: save, assign, and track every lead</li>
+      </ul>
+      <div class="product-ctas">
+        <a class="btn-primary" href="https://www.rangeralert.com">Visit rangeralert.com</a>
+        <a class="btn-ghost" href="https://apps.apple.com/app/id6763807357">Download on the App Store</a>
+      </div>
+    </div>
+    <div class="phone-col">
+      <div class="phone" role="img" aria-label="Ranger Alert app showing a live feed of fire leads">
+        <div class="phone-screen">
+          <div class="app-head">
+            <span class="city">Houston</span>
+            <span class="live"><span class="live-dot"></span>Live</span>
+          </div>
+          <div class="lead-card">
+            <div class="lead-top">
+              <span class="tier tier-a">TIER A</span>
+              <span class="sev">2-Alarm</span>
+              <span class="lead-time">2 min ago</span>
+            </div>
+            <div class="lead-addr">4118 Bellfort Ave</div>
+            <div class="lead-meta">Single Family · Working structure fire</div>
+            <div class="lead-owner">
+              <span><span class="k">Owner</span>&nbsp; <span class="v">On file</span></span>
+              <span><span class="k">Appraised</span>&nbsp; <span class="v">$412K</span></span>
+            </div>
+          </div>
+          <div class="lead-card">
+            <div class="lead-top">
+              <span class="tier tier-a">TIER A</span>
+              <span class="sev">Residential</span>
+              <span class="lead-time">14 min ago</span>
+            </div>
+            <div class="lead-addr">9207 Meadowglen Ln</div>
+            <div class="lead-meta">Townhome · Confirmed incident</div>
+            <div class="lead-owner">
+              <span><span class="k">Owner</span>&nbsp; <span class="v">On file</span></span>
+              <span><span class="k">Appraised</span>&nbsp; <span class="v">$268K</span></span>
+            </div>
+          </div>
+          <div class="lead-card">
+            <div class="lead-top">
+              <span class="tier tier-b">TIER B</span>
+              <span class="sev" style="color:#FB923C">Commercial</span>
+              <span class="lead-time">31 min ago</span>
+            </div>
+            <div class="lead-addr">1550 W 43rd St</div>
+            <div class="lead-meta">Strip center · Units on scene</div>
+            <div class="lead-owner">
+              <span><span class="k">Owner</span>&nbsp; <span class="v">On file</span></span>
+              <span><span class="k">Appraised</span>&nbsp; <span class="v">$1.1M</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">What we stand for</div>
+      <h2 class="title">Speed, accuracy, and the field.</h2>
+      <p class="lede">Everything we build is measured against one question: does it get our customers to the job first, with the right information in hand?</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar"><div class="bar"></div><h3>First on the scene</h3><p>In restoration, the first qualified contact wins the job. Our products are built around being fast — measured in seconds, not hours.</p></div>
+      <div class="pillar"><div class="bar"></div><h3>Verified, not noisy</h3><p>Every lead is checked, classified, and scored before it reaches a customer. We optimize for signal, so our users act with confidence.</p></div>
+      <div class="pillar"><div class="bar"></div><h3>Built for the field</h3><p>Our customers work from trucks and job sites, not desks. Everything we ship is mobile-first, fast, and ready the moment it matters.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="kicker">The company</div>
+      <h2>A Texas fire-tech company.</h2>
+      <p>
+        Fire Claims Recovery LLC is a Texas-based technology company serving the fire
+        restoration, remediation, and insurance-claims industry. We turn live fire activity
+        into an operational advantage for the professionals who rebuild after a loss.
+      </p>
+      <p>
+        Ranger Alert is our first product. It's live across the Houston and Austin metros
+        today, and we're expanding across Texas — with more products for the restoration
+        industry on the way.
+      </p>
+    </div>
+    <div class="stat-grid">
+      <div class="stat"><div class="n">2</div><div class="l">Texas metros live</div></div>
+      <div class="stat"><div class="n">24/7</div><div class="l">Real-time coverage</div></div>
+      <div class="stat"><div class="n">Seconds</div><div class="l">From incident to alert</div></div>
+      <div class="stat"><div class="n">TX</div><div class="l">Built &amp; based in Texas</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <div class="kicker">Get in touch</div>
+    <h2 class="title">Work with Fire Claims Recovery.</h2>
+    <p class="lede" style="margin-left:auto;margin-right:auto;">Questions about Ranger Alert, partnerships, or bringing our coverage to your market? We'd like to hear from you.</p>
+    <a class="btn-primary" href="mailto:support@rangeralert.com">Email us</a>
+    <p class="contact-mail"><a href="mailto:support@rangeralert.com">support@rangeralert.com</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Fire Claims Recovery LLC · Texas</span>
+    <div class="foot-links">
+      <a href="https://www.rangeralert.com">Ranger Alert</a>
+      <a href="https://www.rangeralert.com/privacy/">Privacy</a>
+      <a href="https://www.rangeralert.com/terms/">Terms</a>
+      <a href="mailto:support@rangeralert.com">Contact</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
